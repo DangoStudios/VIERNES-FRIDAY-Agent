@@ -1,0 +1,8 @@
+customtkinter
+tkinterdnd2
+openai
+pyperclip
+keyring
+ddgs
+plyer
+mcp>=2.0
