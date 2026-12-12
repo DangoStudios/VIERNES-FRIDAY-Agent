@@ -45,8 +45,3 @@ Comandos:
 ## Generar el instalador (en tu PC con Windows)
 Doble clic en `construir.bat`. Al terminar queda `installer\Output\FRIDAY-Setup-0.1.0.exe`.
 Para publicarlo: ponlo en la carpeta `public/downloads/` de tu web y usa el botón de `pagina/boton-descarga.html`.
-
-## Telemetría (opcional y apagada por defecto)
-1. Copia `netlify/functions/telemetry.js` a tu proyecto web de Netlify (`netlify/functions/`) e instala `npm i @netlify/blobs` allí.
-2. En `core/telemetry.py` cambia `ENDPOINT` por la URL de tu sitio.
-Hasta que lo cambies, la telemetría queda desactivada y no se muestra la pregunta al usuario.
